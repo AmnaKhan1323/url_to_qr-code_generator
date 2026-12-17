@@ -1,3 +1,17 @@
+# url to qr code generator
+
+A web tool that generates QR codes from URLs, built with JavaScript.
+
+## Run locally
+
+Run `npm install`, then `node index.js`.
+
+## Author
+
+Built by [Amna Khan](https://github.com/AmnaKhan1323) — [Portfolio](https://amnakhan1323.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/amna-khan-38843b204)
+
+---
+
 # 🔗 URL to QR Code Generator
 
 A JavaScript tool that converts any URL into a scannable QR code image.
